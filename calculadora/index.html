@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Simples 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Calculadora</h2>
+
+    <input type="number" id="num1" placeholder="Primeiro número">
+    
+    <select id="operacao">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+    </select>
+
+    <input type="number" id="num2" placeholder="Segundo número">
+
+    <br><br>
+
+    <button onclick="calcular()">Calcular</button>
+    <button onclick="limpar()" class="limpar">Limpar</button>
+
+    <h3>Resultado: <span id="resultado">0</span></h3>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

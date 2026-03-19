@@ -1,0 +1,67 @@
+body {
+    font-family: Arial;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculadora {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    width: 220px;
+}
+
+.display {
+    width: 100%;
+    height: 40px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    text-align: right;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+}
+
+/* Container dos botões */
+.botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+/* Botões padrão */
+button {
+    width: 23%; /* 4 botões por linha */
+    height: 40px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.operador {
+    background: #555;
+    color: white;
+}
+
+.igual {
+    background: orange;
+    color: white;
+}
+
+.limpar {
+    background: red;
+    color: white;
+}
+
+.zero {
+    width: 48%; /*botão com o dobro de largura */
+}
